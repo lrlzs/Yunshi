@@ -1,0 +1,16 @@
+{
+  "name": "yunshi-netease-pwa",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "云拾 · 可安装的网易云音乐搜索与下载 PWA",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/tags.test.mjs tests/util.test.mjs tests/crypto.test.mjs tests/audio.test.mjs",
+    "test:api": "node tests/api-smoke.mjs",
+    "icons": "python tools/generate_icons.py"
+  }
+}
